@@ -15,6 +15,7 @@
   <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
   <!-- Theme CSS -->
   <link href="css/styles.css" rel="stylesheet" />
+  <link href="css/custom.css" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
 </head>
 
@@ -54,111 +55,109 @@
   </nav>
 
   <!-- Page Content -->
-  <div class="container-fluid p-0">
+  <!-- Top Status Bar -->
+  <div class="top-status-bar">
+    <!-- Removed EST. 1997 as requested -->
+    <div id="clock">12:00:00 CST</div>
+  </div>
+
+  <!-- Main Content Container -->
+  <div class="container main-content p-0">
     <!-- About -->
     <section class="resume-section" id="about">
       <div class="resume-section-content">
-        <h1 class="mb-0">Kaloyan <span class="text-primary">Ivanov</span></h1>
-        <div class="subheading mb-5">
-          Chicago, IL · 309-832-2170 ·
-          <a href="mailto:kivanov3@hawk.illinoistech.edu">kivanov3@hawk.illinoistech.edu</a>
+        <img class="img-profile-v2" src="assets/img/profileKaloyan.jpg" alt="Kaloyan Ivanov" />
+        <h1 class="mb-2">
+          Kaloyan Ivanov
+          <i class="fas fa-check-circle verified-badge" title="Verified"></i>
+        </h1>
+        <div class="subheading mb-4" style="color: #666;">
+          DevOps Engineer
         </div>
-        <p class="lead mb-5">
-          DevOps Engineer with over two years of experience in building secure
+        <p class="mb-5" style="max-width: 600px; color: #a0a0a0; font-size: 14px; line-height: 1.7;">
+          Hey, I'm Kaloyan, a DevOps Engineer based in Chicago, IL. I spend most of my time building secure
           and scalable cloud infrastructures. I am looking to apply and expand
           my skills across modern software development while pursuing a
-          Master’s in IT Management. Motivated by challenges that drive
-          innovation in diverse technical environments.
+          Master’s in IT Management.
         </p>
-        <div class="social-icons">
-          <a class="social-icon" href="https://www.linkedin.com/in/kaloyan-ivanov-6637501b9" target="_blank">
-            <i class="fab fa-linkedin-in"></i>
+
+
+
+        <div class="contact-links-list">
+          <!-- Email -->
+          <a href="mailto:kaloyan.i.2000@icloud.com" class="link-item-row">
+            <div class="link-left">
+              <i class="far fa-envelope link-icon"></i>
+              <span>Email</span>
+            </div>
+            <div class="link-right">
+              <span>kaloyan.i.2000@icloud.com</span>
+              <i class="fas fa-arrow-right link-arrow"></i>
+            </div>
           </a>
-          <!-- Add GitHub if available -->
-          <!--
-            <a class="social-icon" href="https://github.com/yourprofile" target="_blank">
-              <i class="fab fa-github"></i>
-            </a>
-            -->
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/kaloyan-ivanov-6637501b9" target="_blank" class="link-item-row">
+            <div class="link-left">
+              <i class="fab fa-linkedin-in link-icon"></i>
+              <span>LinkedIn</span>
+            </div>
+            <div class="link-right">
+              <span>/in/kaloyan-ivanov...</span>
+              <i class="fas fa-arrow-right link-arrow"></i>
+            </div>
+          </a>
         </div>
       </div>
     </section>
-    <hr class="m-0" />
 
     <!-- Experience -->
     <section class="resume-section" id="experience">
       <div class="resume-section-content">
-        <h2 class="mb-5">Experience</h2>
+        <h2 class="mb-5" style="font-size: 12px; letter-spacing: 2px;">EXPERIENCE</h2>
+        <p class="mb-5" style="color: #666;">
+          Throughout my career, I've worked on various projects, from building scalable
+          systems to designing user-friendly interfaces. Here's a brief overview.
+        </p>
 
-        <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="flex-grow-1">
-            <h3 class="mb-0">DevOps Engineer</h3>
-            <div class="subheading mb-3">Schwarz IT, Sofia Bulgaria</div>
-            <ul>
-              <li>
-                Managed and optimized production Kubernetes environments
-                ensuring high availability.
-              </li>
-              <li>
-                Improved API ecosystem security (3000+ APIs) via mTLS in
-                Nginx.
-              </li>
+        <!-- Experience Item 1 -->
+        <div class="timeline-grid">
+          <div class="timeline-date">JUL 2024 — AUG 2025</div>
+          <div class="timeline-content">
+            <h3 class="mb-1">DevOps Engineer at <span class="text-white">Schwarz IT</span></h3>
+            <p class="mb-3" style="color: #666;">Sofia, Bulgaria</p>
+            <ul class="text-muted">
+              <li>Managed and optimized production Kubernetes environments ensuring high availability.</li>
+              <li>Improved API ecosystem security (3000+ APIs) via mTLS in Nginx.</li>
               <li>Deployed services on RHEL 8-9 for internal validation.</li>
-              <li>Led internal training on sidecar container proxies.</li>
-              <li>
-                Optimized Grafana dashboards, reducing load times by 40%.
-              </li>
-              <li>Built and enhanced Azure DevOps pipelines for CI/CD.</li>
-              <li>
-                Queried Postgres and VictoriaMetrics with SQL and PromQL.
-              </li>
+              <li>Optimized Grafana dashboards, reducing load times by 40%.</li>
             </ul>
-          </div>
-          <div class="flex-shrink-0">
-            <span class="text-primary">July 2024 - August 2025</span>
           </div>
         </div>
 
-        <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="flex-grow-1">
-            <h3 class="mb-0">Software Engineer</h3>
-            <div class="subheading mb-3">Avexys, Sofia Bulgaria</div>
-            <ul>
-              <li>
-                Executed deployments of web applications to production
-                environments.
-              </li>
-              <li>
-                Configured and secured Apache Superset, Keycloak, and
-                PostgreSQL.
-              </li>
-              <li>
-                Developed and maintained Vue.js applications, including GIS
-                systems.
-              </li>
+        <!-- Experience Item 2 -->
+        <div class="timeline-grid">
+          <div class="timeline-date">OCT 2022 — JUL 2024</div>
+          <div class="timeline-content">
+            <h3 class="mb-1">Software Engineer at <span class="text-white">Avexys</span></h3>
+            <p class="mb-3" style="color: #666;">Sofia, Bulgaria</p>
+            <ul class="text-muted">
+              <li>Executed deployments of web applications to production environments.</li>
+              <li>Configured and secured Apache Superset, Keycloak, and PostgreSQL.</li>
+              <li>Developed and maintained Vue.js applications, including GIS systems.</li>
             </ul>
-          </div>
-          <div class="flex-shrink-0">
-            <span class="text-primary">October 2022 - July 2024</span>
           </div>
         </div>
 
-        <div class="d-flex flex-column flex-md-row justify-content-between">
-          <div class="flex-grow-1">
-            <h3 class="mb-0">System Administrator Intern</h3>
-            <div class="subheading mb-3">
-              Smar Systems EOOD, Sofia Bulgaria
-            </div>
-            <ul>
+        <!-- Experience Item 3 -->
+        <div class="timeline-grid">
+          <div class="timeline-date">JUN 2021 — SEP 2021</div>
+          <div class="timeline-content">
+            <h3 class="mb-1">System Administrator Intern at <span class="text-white">Smar Systems</span></h3>
+            <p class="mb-3" style="color: #666;">Sofia, Bulgaria</p>
+            <ul class="text-muted">
               <li>Developed shell scripts for automated provisioning.</li>
-              <li>
-                Configured and maintained Linux-based environments for
-                application hosting.
-              </li>
+              <li>Configured and maintained Linux-based environments for application hosting.</li>
             </ul>
-          </div>
-          <div class="flex-shrink-0">
-            <span class="text-primary">June 2021 - September 2021</span>
           </div>
         </div>
       </div>
@@ -390,9 +389,28 @@
       </div>
     </section>
 
+    <!-- Floating Dock -->
+    <div class="floating-dock">
+      <a href="#about" class="dock-item"><i class="fas fa-user"></i></a>
+      <a href="#experience" class="dock-item"><i class="fas fa-briefcase"></i></a>
+      <a href="#education" class="dock-item"><i class="fas fa-graduation-cap"></i></a>
+      <a href="#projects" class="dock-item"><i class="fas fa-code"></i></a>
+    </div>
+
+    <!-- JS for Clock and Email Copy -->
+    <script>
+      // Clock Logic
+      function updateClock() {
+        const now = new Date();
+        const timeString = now.toLocaleTimeString([], { hour12: false });
+        document.getElementById('clock').textContent = timeString + " CST";
+      }
+      setInterval(updateClock, 1000);
+      updateClock();
+    </script>
+
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/scripts.js"></script>
 </body>
 
 </html>
