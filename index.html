@@ -11,22 +11,26 @@
   <!-- Font Awesome -->
   <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
   <!-- Google fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" type="text/css" />
   <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
   <!-- Theme CSS -->
   <link href="css/styles.css" rel="stylesheet" />
   <link href="css/custom.css" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
 </head>
 
 <body id="page-top">
+  <!-- Background Glow Overlay -->
+  <div id="glow-overlay"></div>
   <!-- Navigation -->
   <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
     <a class="navbar-brand js-scroll-trigger" href="#page-top">
       <span class="d-block d-lg-none">Kaloyan Ivanov</span>
       <span class="d-none d-lg-block">
         <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/profileKaloyan.jpg"
-          alt="Kaloyan Ivanov" />
+          alt="Kaloyan Ivanov" loading="lazy" />
       </span>
     </a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
@@ -48,7 +52,10 @@
           <a class="nav-link js-scroll-trigger" href="#skills">Skills</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#projects">Projects</a>
+          <a class="nav-link js-scroll-trigger" href="projects/">Projects</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link js-scroll-trigger" href="certificate/">Certificates</a>
         </li>
       </ul>
     </div>
@@ -59,6 +66,11 @@
   <div class="top-status-bar">
     <!-- Removed EST. 1997 as requested -->
     <div id="clock">12:00:00 CST</div>
+    <div class="status-right">
+      <span class="location"><i class="fas fa-map-marker-alt"></i> Chicago, IL</span>
+      <span class="separator">|</span>
+      <span class="weather" id="weather-display"><i class="fas fa-sun"></i> --°F</span>
+    </div>
   </div>
 
   <!-- Main Content Container -->
@@ -66,20 +78,30 @@
     <!-- About -->
     <section class="resume-section" id="about">
       <div class="resume-section-content">
-        <img class="img-profile-v2" src="assets/img/profileKaloyan.jpg" alt="Kaloyan Ivanov" />
-        <h1 class="mb-2">
-          Kaloyan Ivanov
-          <i class="fas fa-check-circle verified-badge" title="Verified"></i>
-        </h1>
-        <div class="subheading mb-4" style="color: #666;">
-          DevOps Engineer
+        <div class="d-flex align-items-start gap-4 mb-5">
+          <div class="flex-shrink-0">
+            <img class="img-profile-v2" src="assets/img/profileKaloyan.jpg" alt="Kaloyan Ivanov" loading="lazy" />
+          </div>
+          <div class="flex-grow-1">
+            <h1 class="mb-2">
+              Kaloyan Ivanov
+              <i class="fas fa-check-circle verified-badge" title="Verified"></i>
+            </h1>
+            <div class="subheading mb-4">
+              DevOps Engineer
+            </div>
+            <p class="mb-3" style="font-size: 14px; line-height: 1.7;">
+              I’m Kaloyan, a DevOps Engineer based in Chicago, focused on building and operating reliable cloud-native
+              infrastructure.
+            </p>
+            <p class="mb-4" style="font-size: 14px; line-height: 1.7;">
+              My work centers around Kubernetes, CI/CD pipelines, and cloud platforms, with an emphasis on security,
+              scalability, and operational clarity. Alongside industry experience, I’m completing a Master’s in IT
+              Management to strengthen my technical leadership and systems thinking.
+            </p>
+
+          </div>
         </div>
-        <p class="mb-5" style="max-width: 600px; color: #a0a0a0; font-size: 14px; line-height: 1.7;">
-          Hey, I'm Kaloyan, a DevOps Engineer based in Chicago, IL. I spend most of my time building secure
-          and scalable cloud infrastructures. I am looking to apply and expand
-          my skills across modern software development while pursuing a
-          Master’s in IT Management.
-        </p>
 
 
 
@@ -113,18 +135,61 @@
     <!-- Experience -->
     <section class="resume-section" id="experience">
       <div class="resume-section-content">
-        <h2 class="mb-5" style="font-size: 12px; letter-spacing: 2px;">EXPERIENCE</h2>
-        <p class="mb-5" style="color: #666;">
+        <div class="d-flex justify-content-between align-items-center mb-5">
+          <h2 class="mb-0">EXPERIENCE</h2>
+          <div class="dropdown">
+            <button class="btn btn-sm btn-download-pdf dropdown-toggle" type="button"
+              id="downloadCvDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="fas fa-file-pdf me-2"></i> Download PDF
+            </button>
+            <ul class="dropdown-menu" aria-labelledby="downloadCvDropdown">
+              <li>
+                <a class="dropdown-item" href="assets/img/CVEU.pdf"
+                  download="Kaloyan_Ivanov_Resume_EU.pdf">
+                  <i class="fas fa-globe-europe me-2"></i> European format
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="assets/img/CVUSA.pdf"
+                  download="Kaloyan_Ivanov_Resume_US.pdf">
+                  <i class="fas fa-flag-usa me-2"></i> American format
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <p class="mb-5">
           Throughout my career, I've worked on various projects, from building scalable
           systems to designing user-friendly interfaces. Here's a brief overview.
         </p>
+
+        <!-- Experience Item NEW -->
+        <div class="timeline-grid">
+          <div class="timeline-date">AUG 2025 — JAN 2026</div>
+          <div class="timeline-content">
+            <h3 class="mb-1">Software Engineering Consultant at <a href="https://ay2consult.nl/" target="_blank"
+                style="text-decoration: none; border-bottom: none !important;"><span class="text-white">AY2
+                  Consult</span> <img src="assets/img/AY2.png" alt="AY2 Consult Logo"
+                  style="height: 30px; margin-left: 10px; vertical-align: middle;" loading="lazy"></a></h3>
+            <p class="mb-3">Remote</p>
+            <ul class="text-muted">
+              <li>Designed and deployed an automated data processing solution to improve business efficiency.</li>
+              <li>Collaborated with the business owner to align automation outcomes with operational needs.</li>
+              <li>Provided part-time consultation on the integration of different open source software and
+                infrastructure.</li>
+            </ul>
+          </div>
+        </div>
 
         <!-- Experience Item 1 -->
         <div class="timeline-grid">
           <div class="timeline-date">JUL 2024 — AUG 2025</div>
           <div class="timeline-content">
-            <h3 class="mb-1">DevOps Engineer at <span class="text-white">Schwarz IT</span></h3>
-            <p class="mb-3" style="color: #666;">Sofia, Bulgaria</p>
+            <h3 class="mb-1">DevOps Engineer at <a href="https://it.schwarz/en" target="_blank"
+                style="text-decoration: none; border-bottom: none !important;"><span class="text-white">Schwarz
+                  IT</span> <img src="assets/img/SchwarzIT.png" alt="Schwarz IT Logo"
+                  style="height: 30px; margin-left: 10px; vertical-align: middle;" loading="lazy"></a></h3>
+            <p class="mb-3">Sofia, Bulgaria</p>
             <ul class="text-muted">
               <li>Managed and optimized production Kubernetes environments ensuring high availability.</li>
               <li>Improved API ecosystem security (3000+ APIs) via mTLS in Nginx.</li>
@@ -138,8 +203,11 @@
         <div class="timeline-grid">
           <div class="timeline-date">OCT 2022 — JUL 2024</div>
           <div class="timeline-content">
-            <h3 class="mb-1">Software Engineer at <span class="text-white">Avexys</span></h3>
-            <p class="mb-3" style="color: #666;">Sofia, Bulgaria</p>
+            <h3 class="mb-1">Software Engineer at <a href="https://avexys.bg/en/home/" target="_blank"
+                style="text-decoration: none; border-bottom: none !important;"><span class="text-white">Avexys</span>
+                <img src="assets/img/avexys-logo.png" alt="Avexys Logo"
+                  style="height: 30px; margin-left: 10px; vertical-align: middle;" loading="lazy"></a></h3>
+            <p class="mb-3">Sofia, Bulgaria</p>
             <ul class="text-muted">
               <li>Executed deployments of web applications to production environments.</li>
               <li>Configured and secured Apache Superset, Keycloak, and PostgreSQL.</li>
@@ -152,8 +220,11 @@
         <div class="timeline-grid">
           <div class="timeline-date">JUN 2021 — SEP 2021</div>
           <div class="timeline-content">
-            <h3 class="mb-1">System Administrator Intern at <span class="text-white">Smar Systems</span></h3>
-            <p class="mb-3" style="color: #666;">Sofia, Bulgaria</p>
+            <h3 class="mb-1">System Administrator Intern at <a href="https://smartsystems.bg/" target="_blank"
+                style="text-decoration: none; border-bottom: none !important;"><span class="text-white">Smart
+                  Systems</span> <img src="assets/img/smartsystems-logo.png" alt="Smart Systems Logo"
+                  style="height: 30px; margin-left: 10px; vertical-align: middle;" loading="lazy"></a></h3>
+            <p class="mb-3">Sofia, Bulgaria</p>
             <ul class="text-muted">
               <li>Developed shell scripts for automated provisioning.</li>
               <li>Configured and maintained Linux-based environments for application hosting.</li>
@@ -171,7 +242,9 @@
 
         <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
           <div class="flex-grow-1">
-            <h3 class="mb-0">Illinois Institute of Technology</h3>
+            <h3 class="mb-0"><a href="https://www.iit.edu/" target="_blank"
+                style="text-decoration: none; border-bottom: none !important; color: inherit;">Illinois Institute of
+                Technology</a></h3>
             <div class="subheading mb-3">
               Master’s in Information Technology Management (Cybersecurity)
             </div>
@@ -188,7 +261,9 @@
         <div class="d-flex flex-column flex-md-row justify-content-between">
           <div class="flex-grow-1">
             <h3 class="mb-0">
-              Technical University of Sofia (French Faculty)
+              <a href="https://tu-sofia.bg/?lang=en" target="_blank"
+                style="text-decoration: none; border-bottom: none !important; color: inherit;">Technical University of
+                Sofia (French Faculty)</a>
             </h3>
             <div class="subheading mb-3">
               Master in Computer Science & Bachelor in Electrical Engineering
@@ -209,192 +284,42 @@
     <!-- Skills -->
     <section class="resume-section" id="skills">
       <div class="resume-section-content">
-        <h2 class="mb-5">Skills</h2>
-        <ul>
-          <li>
-            <strong>Cloud & DevOps:</strong> Kubernetes <i class="devicon-kubernetes-plain colored"></i>, GCP <i
-              class="devicon-googlecloud-plain colored"></i>, Azure DevOps <i
-              class="devicon-azuredevops-plain colored"></i>,
-            Terraform <i class="devicon-terraform-plain colored"></i>, CI/CD
-          </li>
-          <li>
-            <strong>Infrastructure & Security:</strong> Linux <i class="devicon-linux-plain colored"></i>, RHEL <i
-              class="devicon-redhat-plain colored"></i>, mTLS,
-            Nginx <i class="devicon-nginx-plain colored"></i>, Apigee API Gateway
-          </li>
-          <li>
-            <strong>Observability & Monitoring:</strong> Grafana <i class="devicon-grafana-plain colored"></i>,
-            Alertmanager, Prometheus <i class="devicon-prometheus-plain colored"></i>, VictoriaMetrics
-          </li>
-          <li>
-            <strong>Programming & Data:</strong> Python <i class="devicon-python-plain colored"></i>, Bash <i
-              class="devicon-bash-plain colored"></i>, JavaScript <i class="devicon-javascript-plain colored"></i>,
-            SQL <i class="devicon-postgresql-plain colored"></i>, PromQL
-          </li>
-        </ul>
-      </div>
-    </section>
-    <hr class="m-0" />
+        <h2 class="mb-5">STACK</h2>
+        <div class="stack-container">
+          <!-- Cloud & DevOps -->
+          <i class="devicon-kubernetes-plain colored stack-icon" title="Kubernetes"></i>
+          <i class="devicon-googlecloud-plain colored stack-icon" title="GCP"></i>
+          <i class="devicon-azuredevops-plain colored stack-icon" title="Azure DevOps"></i>
+          <i class="devicon-terraform-plain colored stack-icon" title="Terraform"></i>
 
-    <!-- Projects -->
-    <section class="resume-section" id="projects">
-      <div class="resume-section-content">
-        <h2 class="mb-5">Projects</h2>
-        <div class="row">
-          <div class="col-md-6 mb-4">
-            <a href="#project-1" class="js-scroll-trigger text-decoration-none">
-              <div class="card">
-                <div class="card-body">
-                  <h5 class="card-title text-primary">Personal Site Infrastructure</h5>
-                </div>
-              </div>
-            </a>
-          </div>
-          <div class="col-md-6 mb-4">
-            <a href="#project-2" class="js-scroll-trigger text-decoration-none">
-              <div class="card">
-                <div class="card-body">
-                  <h5 class="card-title text-primary">Water Meter OCR Application</h5>
-                </div>
-              </div>
-            </a>
-          </div>
-          <div class="col-md-6 mb-4">
-            <a href="#project-3" class="js-scroll-trigger text-decoration-none">
-              <div class="card">
-                <div class="card-body">
-                  <h5 class="card-title text-primary">Geospatial Barbershop Optimization Infrastructure</h5>
-                </div>
-              </div>
-            </a>
-          </div>
+          <!-- Infrastructure -->
+          <i class="devicon-linux-plain colored stack-icon" title="Linux"></i>
+          <i class="devicon-nginx-plain colored stack-icon" title="Nginx"></i>
+
+          <!-- Observability -->
+          <i class="devicon-grafana-plain colored stack-icon" title="Grafana"></i>
+          <i class="devicon-prometheus-plain colored stack-icon" title="Prometheus"></i>
+
+          <!-- Code & Data -->
+          <i class="devicon-python-plain colored stack-icon" title="Python"></i>
+          <i class="devicon-bash-plain colored stack-icon" title="Bash"></i>
+          <i class="devicon-javascript-plain colored stack-icon" title="JavaScript"></i>
+          <i class="devicon-postgresql-plain colored stack-icon" title="PostgreSQL"></i>
         </div>
       </div>
     </section>
-
     <hr class="m-0" />
 
-    <!-- Personal Site Infrastructure -->
-    <section class="resume-section" id="project-1">
-      <div class="resume-section-content">
-        <h2 class="mb-5">Personal Site Infrastructure</h2>
-        <div class="subheading mb-3">I architected a secure, self-hosted deployment using k3s Kubernetes on a Raspberry
-          Pi to run my services (cv, grafana).</div>
-        <h5>Key Technologies & Flow:</h5>
-        <ul>
-          <li><strong>Security & NAT Bypass:</strong> Established a Cloudflare Tunnel (Zero Trust) to create a secure,
-            outbound connection, eliminating the need to expose ports on my home network.</li>
-          <li><strong>Cloud-Native Hosting:</strong> Utilized k3s and an Ingress controller for container orchestration
-            and smart traffic routing to my application services.</li>
-          <li><strong>Edge Networking:</strong> Leveraged Cloudflare DNS to route external requests through the secure
-            Tunnel and into the cluster.</li>
-          <li><strong>Automated Deployments:</strong> Implemented a GitOps workflow using Argo CD to automatically sync
-            the cluster's state with a Git repository, enabling seamless and version-controlled application updates.
-          </li>
-        </ul>
-        <h5>Demonstrated Skills:</h5>
-        <p>Kubernetes (k3s), Cloudflare Tunnels (Zero Trust), Ingress Controllers, Security, Self-Hosting, GitOps, Argo
-          CD.</p>
-        <img class="img-fluid mt-4" src="assets/img/Pi.png" alt="Project Diagram">
-      </div>
-    </section>
 
-    <hr class="m-0" />
-
-    <!-- Water Meter OCR Application -->
-    <section class="resume-section" id="project-2">
-      <div class="resume-section-content">
-        <h2 class="mb-5">Water Meter OCR Application (Pre-Generative AI Solution)</h2>
-        <div class="subheading mb-3">I developed a full-stack Optical Character Recognition (OCR) Progressive Web App
-          (PWA) for a water utility company to automate meter reading. The application was designed for mobile use only,
-          demonstrating expertise in ML model deployment and modern web development.</div>
-        <h5>Key Contributions & Technologies:</h5>
-        <ul>
-          <li><strong>Machine Learning (End-to-End):</strong>
-            <ul>
-              <li>Personally curated, annotated, and prepared the training data.</li>
-              <li>Trained a TensorFlow Object Detection model to locate the digits on the meter.</li>
-              <li>Integrated a YOLOv5 model to read the detected numbers, achieving an accuracy of approximately 86%.
-                This pre-dates advanced, off-the-shelf generative AI features.</li>
-            </ul>
-          </li>
-          <li><strong>Backend & Model Serving:</strong> Built a robust API using Python FastAPI to handle image uploads,
-            execute the ML inference pipeline, and return the reading.</li>
-          <li><strong>Frontend:</strong> Created a user-friendly interface using Vue.js for seamless image submission
-            and display of results.</li>
-        </ul>
-        <h5>Demonstrated Skills:</h5>
-        <p>TensorFlow (Object Detection), YOLOv5, ML Data Preparation/Annotation, Python FastAPI, Vue.js, Full-Stack
-          Development, Production Model Deployment.</p>
-        <div class="ratio ratio-16x9 mt-4">
-          <iframe src="https://www.youtube.com/embed/lpmiceNpndM" title="YouTube video player" allowfullscreen></iframe>
-        </div>
-      </div>
-    </section>
-
-    <hr class="m-0" />
-
-    <!-- Geospatial Barbershop Optimization Infrastructure -->
-    <section class="resume-section" id="project-3">
-      <div class="resume-section-content">
-        <h2 class="mb-5">Geospatial Barbershop Optimization Infrastructure</h2>
-
-        <p class="lead mb-4">
-          Built a high-performance geospatial data pipeline and microservices
-          architecture to identify optimal barbershop locations. The system
-          ingests raw demographic data from the National Statistical Institute
-          (NSI), using Python and GeoPandas to process and transform
-          large-scale datasets into optimized map tiles. These tiles are
-          served via a dedicated tile server, allowing for fluid,
-          multi-zoom-level visualization of demographic density. This is
-          cross-referenced with barbershop location data scraped via the
-          Google Places API, utilizing a custom spatial grid algorithm to
-          calculate the saturation of businesses per square kilometer.
-        </p>
-        <p class="lead mb-4">
-          The infrastructure is deployed on a K3s (Lightweight Kubernetes)
-          cluster, prioritizing a security-first "Zero Trust" architecture.
-          Each microservice is protected by Keycloak for Identity and Access
-          Management (IAM). Rather than embedding security logic into the
-          application code, I implemented an Envoy sidecar proxy for each
-          service to handle all OIDC (OpenID Connect) authentication and
-          authorization flows. This decoupling ensures that the core services
-          remain lightweight and focus purely on geospatial computation while
-          maintaining a hardened, enterprise-grade security perimeter.
-        </p>
-        <p class="lead mb-4">
-          <strong>Live Demo:</strong> <a href="http://mustaci.com" target="_blank">mustaci.com</a> (Test User: Dalakov /
-          Pass: 1234)
-        </p>
-        <h5>Key Technologies:</h5>
-        <ul>
-          <li>
-            <strong>Geospatial Processing:</strong> Python, GeoPandas, Custom
-            Spatial Grid Algorithms
-          </li>
-          <li>
-            <strong>Infrastructure & Orchestration:</strong> K3s (Kubernetes),
-            Envoy Sidecar Proxy
-          </li>
-          <li>
-            <strong>Security (Zero Trust):</strong> Keycloak (IAM), OIDC
-            Authentication
-          </li>
-          <li>
-            <strong>Data Sources:</strong> Google Places API, National
-            Statistical Institute (NSI)
-          </li>
-        </ul>
-        <img class="img-fluid mt-4" src="assets/img/LocationPicker.png" alt="Geospatial Architecture Diagram" />
-      </div>
-    </section>
 
     <!-- Floating Dock -->
     <div class="floating-dock">
       <a href="#about" class="dock-item"><i class="fas fa-user"></i></a>
       <a href="#experience" class="dock-item"><i class="fas fa-briefcase"></i></a>
       <a href="#education" class="dock-item"><i class="fas fa-graduation-cap"></i></a>
-      <a href="#projects" class="dock-item"><i class="fas fa-code"></i></a>
+      <a href="projects/" class="dock-item"><i class="fas fa-code"></i></a>
+      <a href="certificate/" class="dock-item"><i class="fas fa-award"></i></a>
+      <a href="bookmeeting/" class="dock-item"><i class="fas fa-phone"></i></a>
     </div>
 
     <!-- JS for Clock and Email Copy -->
@@ -403,10 +328,75 @@
       function updateClock() {
         const now = new Date();
         const timeString = now.toLocaleTimeString([], { hour12: false });
-        document.getElementById('clock').textContent = timeString + " CST";
+        if (document.getElementById('clock')) {
+          document.getElementById('clock').textContent = timeString + " CST";
+        }
       }
       setInterval(updateClock, 1000);
       updateClock();
+
+      // Weather Logic (Chicago)
+      function updateWeather() {
+        // Chicago Coordinates: 41.8781, -87.6298
+        fetch('https://api.open-meteo.com/v1/forecast?latitude=41.8781&longitude=-87.6298&current=temperature_2m,weather_code&temperature_unit=fahrenheit')
+          .then(response => response.json())
+          .then(data => {
+            if (data.current) {
+              const temp = Math.round(data.current.temperature_2m);
+              const code = data.current.weather_code;
+              let iconClass = 'fa-sun';
+
+              // Simple WMO code mapping
+              if (code >= 0 && code <= 3) iconClass = 'fa-sun'; // Clear/Cloudy
+              else if (code >= 45 && code <= 48) iconClass = 'fa-smog'; // Fog
+              else if (code >= 51 && code <= 67) iconClass = 'fa-cloud-rain'; // Drizzle/Rain
+              else if (code >= 71 && code <= 77) iconClass = 'fa-snowflake'; // Snow
+              else if (code >= 80 && code <= 82) iconClass = 'fa-cloud-showers-heavy'; // Showers
+              else if (code >= 95) iconClass = 'fa-bolt'; // Thunderstorm
+
+              const weatherDisplay = document.getElementById('weather-display');
+              if (weatherDisplay) {
+                weatherDisplay.innerHTML = `<i class="fas ${iconClass}"></i> ${temp}°F`;
+              }
+            }
+          })
+          .catch(err => console.error('Weather fetch failed:', err));
+      }
+
+      // Update weather immediately and every 30 minutes
+      updateWeather();
+      setInterval(updateWeather, 30 * 60 * 1000);
+
+      // Press C to Copy
+      document.addEventListener('keydown', function (event) {
+        if (event.key.toLowerCase() === 'c') {
+          // Copy email
+          const email = "kaloyan.i.2000@icloud.com";
+          navigator.clipboard.writeText(email).then(() => {
+            // Show feedback
+            const feedback = document.getElementById('copyFeedback');
+            const keyBadge = document.querySelector('.key-badge');
+
+            if (feedback) feedback.classList.add('show');
+            if (keyBadge) keyBadge.classList.add('pressed');
+
+            setTimeout(() => {
+              if (feedback) feedback.classList.remove('show');
+              if (keyBadge) keyBadge.classList.remove('pressed');
+            }, 2000);
+          });
+        }
+      });
+      // Background Glow Logic
+      const glowOverlay = document.getElementById('glow-overlay');
+      if (glowOverlay) {
+        document.addEventListener('mousemove', (e) => {
+          const x = e.clientX;
+          const y = e.clientY;
+          glowOverlay.style.setProperty('--mouse-x', `${x}px`);
+          glowOverlay.style.setProperty('--mouse-y', `${y}px`);
+        });
+      }
     </script>
 
     <!-- Bootstrap JS -->

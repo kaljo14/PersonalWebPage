@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="Book a call with Kaloyan Ivanov" />
+    <meta name="author" content="Kaloyan Ivanov" />
+    <title>Kaloyan Ivanov - Book a Call</title>
+    <link rel="icon" type="image/png" href="../assets/img/portfolio.png" />
+    <!-- Font Awesome -->
+    <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+    <!-- Google fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet"
+        type="text/css" />
+    <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
+    <!-- Theme CSS -->
+    <link href="../css/styles.css" rel="stylesheet" />
+    <link href="../css/custom.css" rel="stylesheet" />
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body id="page-top">
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
+        <a class="navbar-brand js-scroll-trigger" href="../index.html">
+            <span class="d-block d-lg-none">Kaloyan Ivanov</span>
+            <span class="d-none d-lg-block">
+                <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="../assets/img/profileKaloyan.jpg"
+                    alt="Kaloyan Ivanov" loading="lazy" />
+            </span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
+            aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link js-scroll-trigger" href="../index.html#about">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link js-scroll-trigger" href="../index.html#experience">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link js-scroll-trigger" href="../index.html#education">Education</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link js-scroll-trigger" href="../index.html#skills">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link js-scroll-trigger" href="../projects/index.html">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link js-scroll-trigger" href="../certificate/">Certificates</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <!-- Top Status Bar -->
+    <div class="top-status-bar">
+        <div id="clock">12:00:00 CST</div>
+    </div>
+
+    <!-- Main Content Container -->
+    <div class="container-fluid p-0" style="max-width: none !important; width: 100% !important;">
+        <section class="resume-section" id="book-call">
+            <div class="resume-section-content">
+                <h2 class="mb-5">Book a Call</h2>
+                <div class="subheading mb-3">Schedule a time to discuss potential collaboration or opportunities.</div>
+
+                <!-- Cal.com embed code -->
+                <div style="width:100%;height:100%;overflow:scroll" id="my-cal-inline"></div>
+                <script type="text/javascript">
+                    (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; typeof namespace === "string" ? (cal.ns[namespace] = api) && p(api, arguments) : p(cal, arguments); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+                    Cal("init", { origin: "https://cal.com" });
+
+                    Cal("inline", {
+                        elementOrSelector: "#my-cal-inline",
+                        calLink: "kaloyan-ivanov-w5scb9",
+                        layout: "month_view"
+                    });
+
+                    Cal("ui", { "styles": { "branding": { "brandColor": "#d35400" } }, "hideEventTypeDetails": false, "layout": "month_view" });
+                </script>
+            </div>
+        </section>
+    </div>
+
+    <!-- Floating Dock -->
+    <div class="floating-dock">
+        <a href="../index.html#about" class="dock-item"><i class="fas fa-user"></i></a>
+        <a href="../index.html#experience" class="dock-item"><i class="fas fa-briefcase"></i></a>
+        <a href="../index.html#education" class="dock-item"><i class="fas fa-graduation-cap"></i></a>
+        <a href="../projects/index.html" class="dock-item"><i class="fas fa-code"></i></a>
+        <a href="../certificate/" class="dock-item"><i class="fas fa-award"></i></a>
+        <a href="#book-call" class="dock-item"><i class="fas fa-phone"></i></a>
+    </div>
+
+    <!-- JS for Clock -->
+    <script>
+        // Clock Logic
+        function updateClock() {
+            const now = new Date();
+            const timeString = now.toLocaleTimeString([], { hour12: false });
+            document.getElementById('clock').textContent = timeString + " CST";
+        }
+        setInterval(updateClock, 1000);
+        updateClock();
+    </script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
